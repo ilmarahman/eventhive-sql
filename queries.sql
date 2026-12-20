@@ -32,7 +32,7 @@ SELECT
     e.id AS event_id,
     e.title,
     e.available_seats,
-    e.price_per_ticket AS price
+    e.price
 FROM events AS e
 WHERE e.category = 'tech'
   AND e.available_seats >= 1
