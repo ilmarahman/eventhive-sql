@@ -134,7 +134,7 @@ Results are ordered by `revenue DESC, e.id ASC`.
 
 ## Viva Video
 
-Your video submission link: [Paste your publicly accessible Google Drive or YouTube link here]
+Video URL(This folder has 4 video): https://drive.google.com/drive/folders/1DpkcuJy79PmNoRtqfuf0GxR0tfGxdlh9?usp=sharing
 
 ## Conclusion
 
