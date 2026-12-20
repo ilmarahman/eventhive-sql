@@ -77,7 +77,7 @@ Stores every ticket reservation made by a user for an event. It links `users` an
 
 ## ERD
 
-![EventHive Event Ticketing ERD](https://drive.google.com/file/d/1O75OiCPI0Dqz0YhRPxRDlFSRzF62wmxN/view?usp=sharing)
+EventHive Event Ticketing ERD: https://drive.google.com/file/d/1O75OiCPI0Dqz0YhRPxRDlFSRzF62wmxN/view?usp=sharing
 
 ## `queries.sql` Explanation
 
